@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /beheer
+Disallow: /api/
+Sitemap: https://www.bellavienails.nl/sitemap.xml

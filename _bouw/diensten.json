@@ -1,0 +1,93 @@
+{
+  "bron": "bellavie-nails.salonized.com, 24 september 2026. Alle behandelingen inclusief Russian manicure.",
+  "categorieen": [
+    {
+      "id": "biab", "naam": "BIAB", "intro": "Builder in a bottle: een sterke, natuurlijke gel op je eigen nagel. Groeit mee, breekt niet.",
+      "diensten": [
+        { "id": "biab-natural", "naam": "BIAB Natural", "duur": 90, "prijs": 50, "soort": "basis", "omschrijving": "Heb je nog product van een andere salon? Boek dan ook Verwijderen oud product (ander salon gezet)." }
+      ]
+    },
+    {
+      "id": "polygel", "naam": "Polygel", "intro": "Licht, sterk en te verlengen. Voor wie graag wat meer lengte wil.",
+      "diensten": [
+        { "id": "polygel-nieuw", "naam": "Nieuwe set polygel", "duur": 100, "prijs": 55, "soort": "basis", "omschrijving": "Heb je nog product van een andere salon? Boek dan ook Verwijderen oud product (ander salon gezet)." },
+        { "id": "polygel-opvullen", "naam": "Opvullen polygel", "duur": 100, "prijs": 50, "soort": "basis", "omschrijving": "Alleen te boeken als je polygel bij Bellavie is gezet. Kom je van een andere salon? Kies dan Nieuwe set polygel plus Verwijderen oud product (ander salon gezet)." }
+      ]
+    },
+    {
+      "id": "gelpolish", "naam": "Gelpolish", "intro": "Een kleur die weken mooi blijft, op je natuurlijke nagels of op je set.",
+      "diensten": [
+        { "id": "gelpolish-natuurlijk", "naam": "Gelpolish op natuurlijke nagels", "duur": 90, "prijs": 35, "soort": "basis", "omschrijving": "Een langdurige kleur die tot weken mooi blijft." },
+        { "id": "gelpolish-kunst", "naam": "Gelpolish op kunstnagels", "duur": 15, "prijs": 15, "soort": "extra", "omschrijving": "Gelpolish op kunstnagels (BIAB of polygel) voor een kleurtje." }
+      ]
+    },
+    {
+      "id": "manicure", "naam": "Manicure", "intro": "De Russian manicure zit in elke behandeling. Alleen een manicure? Dat kan ook.",
+      "diensten": [
+        { "id": "russian-manicure", "naam": "Russian manicure", "duur": 60, "prijs": 30, "soort": "basis", "omschrijving": "Een verzorgde manicure waarbij de nagelriemen grondig en netjes worden behandeld met een elektrische vijl. Bij elke behandeling inbegrepen." }
+      ]
+    },
+    {
+      "id": "french", "naam": "French", "intro": "De klassieker: natuurlijke basis met een witte of gekleurde rand.",
+      "diensten": [
+        { "id": "french", "naam": "French", "duur": 15, "prijs": 10, "soort": "extra", "omschrijving": "Een klassieke look met een natuurlijke basis en een witte of gekleurde nagelrand. Extra bovenop een nieuwe set of opvulbeurt." }
+      ]
+    },
+    {
+      "id": "nailart", "naam": "Nail art", "intro": "Van een enkel hartje tot 3D. Per nagel, dus je kiest zelf hoeveel.",
+      "diensten": [
+        { "id": "nailart-1", "naam": "Nail art level 1, per nagel", "duur": 5, "prijs": 1.5, "soort": "pernagel", "omschrijving": "Basic art: dots, lijnen, hartjes." },
+        { "id": "nailart-2", "naam": "Nail art level 2, per nagel", "duur": 10, "prijs": 2.5, "soort": "pernagel", "omschrijving": "Creative art: bloominggel, marble designs, chrome nail art." },
+        { "id": "nailart-3", "naam": "Nail art level 3, per nagel", "duur": 15, "prijs": 3.5, "soort": "pernagel", "omschrijving": "Luxury art: 3D nail art, sculpting." }
+      ]
+    },
+    {
+      "id": "extra", "naam": "Extra per nagel", "intro": "Kleine details die het afmaken.",
+      "diensten": [
+        { "id": "sticker", "naam": "Sticker", "duur": 1, "prijs": 1, "soort": "pernagel" },
+        { "id": "goldflakes", "naam": "Goldflakes", "duur": 1, "prijs": 1, "soort": "pernagel" },
+        { "id": "droogbloemetjes", "naam": "Droogbloemetjes", "duur": 1, "prijs": 1.5, "soort": "pernagel" },
+        { "id": "charm", "naam": "Charm", "duur": 1, "prijs": 2, "soort": "pernagel" },
+        { "id": "glitter", "naam": "Glitter", "duur": 1, "prijs": 2, "soort": "pernagel" },
+        { "id": "diamant", "naam": "Diamant", "duur": 1, "prijs": 2, "soort": "pernagel" },
+        { "id": "chrome-parel", "naam": "Parel chrome, hele nagel", "duur": 5, "prijs": 1.5, "soort": "pernagel" },
+        { "id": "chrome-kleur", "naam": "Gekleurde chrome, hele nagel", "duur": 15, "prijs": 2, "soort": "pernagel" },
+        { "id": "nail-foil", "naam": "Nail foil", "duur": 15, "prijs": 1, "soort": "pernagel" }
+      ]
+    },
+    {
+      "id": "cateye", "naam": "Cateye", "intro": "Diepe glans met een magneet.",
+      "diensten": [
+        { "id": "cateye", "naam": "Cateye", "duur": 15, "prijs": 20, "soort": "extra", "omschrijving": "Een speciale gelpolish waarbij met een magneet een diep en glanzend effect wordt gecreëerd. Extra bovenop een nieuwe set of opvulbeurt (behalve bij gelpolish op natuurlijke nagels)." }
+      ]
+    },
+    {
+      "id": "babyboom", "naam": "Babyboom", "intro": "Een subtiele overloop, van nude naar wit of in kleur.",
+      "diensten": [
+        { "id": "babyboom-wit", "naam": "Babyboom, nude naar wit", "duur": 20, "prijs": 15, "soort": "extra", "omschrijving": "Een subtiele overloop. Extra bovenop een nieuwe set of opvulbeurt." },
+        { "id": "babyboom-kleur", "naam": "Babyboom, gekleurd", "duur": 30, "prijs": 10, "soort": "extra", "omschrijving": "Een subtiele overloop in kleur. Extra bovenop een nieuwe set of opvulbeurt." }
+      ]
+    },
+    {
+      "id": "verlenging", "naam": "Verlenging", "intro": "Alleen mogelijk bij kunstnagels (polygel).",
+      "diensten": [
+        { "id": "verlenging-s", "naam": "Verlenging small", "duur": 15, "prijs": 10, "soort": "extra" },
+        { "id": "verlenging-m", "naam": "Verlenging medium", "duur": 10, "prijs": 15, "soort": "extra" },
+        { "id": "verlenging-l", "naam": "Verlenging long", "duur": 15, "prijs": 20, "soort": "extra" }
+      ]
+    },
+    {
+      "id": "reparatie", "naam": "Reparatie", "intro": "Een losse of beschadigde nagel netjes hersteld.",
+      "diensten": [
+        { "id": "reparatie", "naam": "Reparatie, per nagel", "duur": 5, "prijs": 5, "soort": "pernagel", "omschrijving": "Bij 5 nagels of meer geldt dit als een nieuwe set: boek dan die behandeling." }
+      ]
+    },
+    {
+      "id": "verwijderen", "naam": "Verwijderen", "intro": "Oud product er eerst netjes af, voordat er een nieuwe set op komt.",
+      "diensten": [
+        { "id": "verwijderen-eigen", "naam": "Verwijderen oud product, door Bellavie gezet", "duur": 40, "prijs": 15, "soort": "basis" },
+        { "id": "verwijderen-ander", "naam": "Verwijderen oud product, door andere salon gezet", "duur": 30, "prijs": 20, "soort": "basis" }
+      ]
+    }
+  ]
+}
